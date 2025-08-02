@@ -1,10 +1,58 @@
+#movieInput {
+  width: 300px;
+  height: 40px;
+  font-size: 1.2em;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #222;
+  color: white;
+}
+
+#movieInput::placeholder {
+  color: rgba(255,255,255,0.25);
+}
+
+#searchBtn {
+  height: 40px;
+  font-size: 1.1em;
+  padding: 0 20px;
+  border-radius: 8px;
+  border: none;
+  background: #444;
+  color: rgba(255,255,255,0.4);
+  margin-left: 10px;
+  cursor: pointer;
+}
 body {
   font-family: Arial, sans-serif;
   text-align: center;
+  background-color: black;
+  color: white;
+}
+
+.movie-card {
+  border: 2px solid #444;
+  border-radius: 12px;
+  background: #181818;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 400px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+h1 {
+  font-size: 3em;
+  background-color: #222;
+  color: red;
+  padding: 20px 0;
+  margin: 0;
+  border-radius: 10px;
 }
 
 #movieResult {
-  margin-top: 20px;
+  margin-top: 40px;
+  margin-bottom: 40px;
 }
 
 .movie-poster {

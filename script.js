@@ -37,11 +37,13 @@ function getMovieDetails(movie) {
                     movieResult.innerHTML = "";
                 }
                 movieResult.innerHTML = `
+                <div class="movie-card">
                    <h2>${movieData.title}</h2> 
                    ${getImage(movieData)}
                    <p>Release Date: ${movieData.release_date}</p>
                    <p>${movieData.overview}</p>
-                   <p>Rating: ${movieData.vote_average}</p>`;
+                   <p>Rating: ${movieData.vote_average}</p>
+                   </div>`;
                 getSimilarMovie(movieData);
             } else {
                 throw new Error("Oops! Couldn't load movie details.");
@@ -69,11 +71,13 @@ function getSimilarMovie(movie) {
             let similarHTML = "";
             similarData.results.slice(0, 5).forEach(similar => {
                 similarHTML += `
+                <div class="movie-card">
                  <h2>${similar.title}</h2>
                    ${getImage(similar)}
                    <p>Release Date: ${similar.release_date}</p>
                    <p>${similar.overview}</p>
-                   <p>Rating: ${similar.vote_average}</p>`;
+                   <p>Rating: ${similar.vote_average}</p>
+                   </div>`;
             });
             movieResult.innerHTML += similarHTML;
         } else {
